@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it."
+title: "pq-tesla-adsb"
+version: 0.1.0
+date-released: 2026-12-02
+authors:
+  - family-names: Sayed
+    given-names: Rayyan

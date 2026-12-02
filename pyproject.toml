@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pq-tesla-adsb"
+version = "0.1.0"
+description = "Post-quantum bootstrap for TESLA-authenticated ADS-B over the 1090ES channel (simulation only)"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = ["cryptography", "numpy", "simpy"]
+
+[project.optional-dependencies]
+pq = ["liboqs-python"]
+dev = ["pytest", "hypothesis", "ruff", "mypy", "pre-commit", "matplotlib"]
+
+[tool.setuptools.packages.find]
+include = ["adsb_pq*"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.mypy]
+strict = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
