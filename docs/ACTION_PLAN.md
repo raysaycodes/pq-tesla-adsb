@@ -1,4 +1,4 @@
-# PQ-TESLA-ADSB: Action Plan (Stage 1 ships today)
+# PQ-TESLA-ADSB: Action Plan 
 
 **Working title:** Post-quantum bootstrap for TESLA-authenticated ADS-B over the 1090ES channel
 **Repo name (suggested):** `pq-tesla-adsb`
