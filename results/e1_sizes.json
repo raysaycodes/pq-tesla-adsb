@@ -1,0 +1,136 @@
+{
+ "schema_version": 1,
+ "experiment": "e1_sizes",
+ "meta": {
+  "git_commit": "c35ebffb057a9dac3ee0e694313c2a393385e10f",
+  "libraries": {
+   "python": "3.11.9",
+   "numpy": "2.4.6",
+   "simpy": "4.1.2",
+   "cryptography": "51.0.0",
+   "pqcrypto": "0.4.0"
+  },
+  "hardware": {
+   "machine": "AMD64",
+   "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+   "system": "Windows 10",
+   "cpu_count": 16
+  },
+  "seed": null,
+  "modelled": false,
+  "notes": "Analytic from published sizes; sig_bytes_measured is one sample (Falcon is variable-length). Message counts are lower bounds before loss."
+ },
+ "params": {
+  "payload_bits": 56,
+  "header_bits": 32,
+  "data_bytes_per_msg": 3,
+  "bootstrap_payload_bytes": 27
+ },
+ "rows": [
+  {
+   "scheme": "ed25519",
+   "label": "Ed25519 (baseline)",
+   "family": "classical",
+   "standard": "RFC 8032",
+   "pk_bytes": 32,
+   "sig_bytes_published": 64,
+   "sig_bytes_measured": null,
+   "ratio_vs_ed25519": 1.0,
+   "raw_msgs_no_header": 10,
+   "bootstrap_payload_bytes": 27,
+   "blob_bytes": 91,
+   "msgs_with_headers": 31,
+   "pk_msgs_if_sent": 5
+  },
+  {
+   "scheme": "falcon512",
+   "label": "Falcon-512",
+   "family": "lattice",
+   "standard": "Falcon spec",
+   "pk_bytes": 897,
+   "sig_bytes_published": 666,
+   "sig_bytes_measured": 655,
+   "ratio_vs_ed25519": 10.40625,
+   "raw_msgs_no_header": 96,
+   "bootstrap_payload_bytes": 27,
+   "blob_bytes": 693,
+   "msgs_with_headers": 232,
+   "pk_msgs_if_sent": 129
+  },
+  {
+   "scheme": "falcon1024",
+   "label": "Falcon-1024",
+   "family": "lattice",
+   "standard": "Falcon spec",
+   "pk_bytes": 1793,
+   "sig_bytes_published": 1280,
+   "sig_bytes_measured": 1267,
+   "ratio_vs_ed25519": 20.0,
+   "raw_msgs_no_header": 183,
+   "bootstrap_payload_bytes": 27,
+   "blob_bytes": 1307,
+   "msgs_with_headers": 437,
+   "pk_msgs_if_sent": 257
+  },
+  {
+   "scheme": "mldsa44",
+   "label": "ML-DSA-44",
+   "family": "lattice",
+   "standard": "FIPS 204",
+   "pk_bytes": 1312,
+   "sig_bytes_published": 2420,
+   "sig_bytes_measured": 2420,
+   "ratio_vs_ed25519": 37.8125,
+   "raw_msgs_no_header": 346,
+   "bootstrap_payload_bytes": 27,
+   "blob_bytes": 2447,
+   "msgs_with_headers": 817,
+   "pk_msgs_if_sent": 188
+  },
+  {
+   "scheme": "mldsa65",
+   "label": "ML-DSA-65",
+   "family": "lattice",
+   "standard": "FIPS 204",
+   "pk_bytes": 1952,
+   "sig_bytes_published": 3309,
+   "sig_bytes_measured": 3309,
+   "ratio_vs_ed25519": 51.703125,
+   "raw_msgs_no_header": 473,
+   "bootstrap_payload_bytes": 27,
+   "blob_bytes": 3336,
+   "msgs_with_headers": 1113,
+   "pk_msgs_if_sent": 279
+  },
+  {
+   "scheme": "slhdsa128s",
+   "label": "SLH-DSA-128s",
+   "family": "hash",
+   "standard": "FIPS 205",
+   "pk_bytes": 32,
+   "sig_bytes_published": 7856,
+   "sig_bytes_measured": 7856,
+   "ratio_vs_ed25519": 122.75,
+   "raw_msgs_no_header": 1123,
+   "bootstrap_payload_bytes": 27,
+   "blob_bytes": 7883,
+   "msgs_with_headers": 2629,
+   "pk_msgs_if_sent": 5
+  },
+  {
+   "scheme": "slhdsa128f",
+   "label": "SLH-DSA-128f",
+   "family": "hash",
+   "standard": "FIPS 205",
+   "pk_bytes": 32,
+   "sig_bytes_published": 17088,
+   "sig_bytes_measured": 17088,
+   "ratio_vs_ed25519": 267.0,
+   "raw_msgs_no_header": 2442,
+   "bootstrap_payload_bytes": 27,
+   "blob_bytes": 17115,
+   "msgs_with_headers": 5706,
+   "pk_msgs_if_sent": 5
+  }
+ ]
+}

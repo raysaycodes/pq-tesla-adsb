@@ -1,1 +1,1 @@
-"""Benchmark CLI: size table, timing, simulation sweeps -> results/."""
+"""Benchmark CLI and experiments: size table, timing, simulation sweeps -> results/."""

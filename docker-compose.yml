@@ -1,2 +1,16 @@
-# TODO (Block 4): api service (+ optional postgres/redis in Stage 2).
-services: {}
+# `docker compose up` starts the Django API on http://localhost:8000/api/
+# Dashboard: `make web` (Angular dev server on :4200 auto-detects the API).
+# Stage 2+: Celery/Redis/Postgres are not needed yet (runs are small and synchronous).
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      DJANGO_DEBUG: "1"
+      DJANGO_ALLOWED_HOSTS: "localhost,127.0.0.1"
+      CORS_ALLOWED_ORIGINS: "http://localhost:4200"
+    volumes:
+      - api-data:/data
+volumes:
+  api-data:

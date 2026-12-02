@@ -1,0 +1,85 @@
+{
+ "schema_version": 1,
+ "experiment": "e2_timing",
+ "meta": {
+  "git_commit": "c35ebffb057a9dac3ee0e694313c2a393385e10f",
+  "libraries": {
+   "python": "3.11.9",
+   "numpy": "2.4.6",
+   "simpy": "4.1.2",
+   "cryptography": "51.0.0",
+   "pqcrypto": "0.4.0"
+  },
+  "hardware": {
+   "machine": "AMD64",
+   "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+   "system": "Windows 10",
+   "cpu_count": 16
+  },
+  "seed": null,
+  "modelled": false,
+  "notes": "Wall-clock on the machine in meta.hardware."
+ },
+ "params": {
+  "iterations": 20,
+  "statistic": "median"
+ },
+ "rows": [
+  {
+   "scheme": "ed25519",
+   "label": "Ed25519 (baseline)",
+   "iterations": 20,
+   "keygen_ms": 0.05734999285778031,
+   "sign_ms": 0.09524999768473208,
+   "verify_ms": 0.14090001059230417
+  },
+  {
+   "scheme": "falcon512",
+   "label": "Falcon-512",
+   "iterations": 20,
+   "keygen_ms": 20.16909999656491,
+   "sign_ms": 5.910649990255479,
+   "verify_ms": 0.07144999108277261
+  },
+  {
+   "scheme": "falcon1024",
+   "label": "Falcon-1024",
+   "iterations": 20,
+   "keygen_ms": 86.2786500074435,
+   "sign_ms": 22.338499999023043,
+   "verify_ms": 0.24375000066356733
+  },
+  {
+   "scheme": "mldsa44",
+   "label": "ML-DSA-44",
+   "iterations": 20,
+   "keygen_ms": 0.5363000018405728,
+   "sign_ms": 0.9672000087448396,
+   "verify_ms": 0.243499998759944
+  },
+  {
+   "scheme": "mldsa65",
+   "label": "ML-DSA-65",
+   "iterations": 20,
+   "keygen_ms": 0.7842999912099913,
+   "sign_ms": 1.1838999998872168,
+   "verify_ms": 0.4082999948877841
+  },
+  {
+   "scheme": "slhdsa128s",
+   "label": "SLH-DSA-128s",
+   "iterations": 5,
+   "keygen_ms": 244.31249999906868,
+   "sign_ms": 1897.6846000005025,
+   "verify_ms": 1.8875000096159056
+  },
+  {
+   "scheme": "slhdsa128f",
+   "label": "SLH-DSA-128f",
+   "iterations": 10,
+   "keygen_ms": 4.077749996213242,
+   "sign_ms": 86.96054999745684,
+   "verify_ms": 5.243350002274383
+  }
+ ]
+}

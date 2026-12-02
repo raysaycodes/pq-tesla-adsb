@@ -1,11 +1,31 @@
-.PHONY: setup test lint reproduce
+PY ?= python
+
+.PHONY: setup test lint reproduce figures api web web-static clean-results
+
 setup:
-	python -m pip install -e ".[dev]"
+	$(PY) -m pip install -r requirements.txt
+	cd frontend && npm ci
+
 test:
-	pytest
+	$(PY) -m pytest
+	cd frontend && npx ng test --watch=false
+
 lint:
-	ruff check . && mypy adsb_pq
+	ruff check .
+	mypy adsb_pq
+
+# Regenerates E1-E6 and the README figure with fixed seeds (E2 timing depends on the machine).
 reproduce:
-	python -m adsb_pq.bench sizes
-	python -m adsb_pq.bench timing
-	python -m adsb_pq.bench latency
+	$(PY) -m adsb_pq.bench all
+
+figures:
+	$(PY) -m adsb_pq.bench figures
+
+api:
+	cd backend && $(PY) manage.py migrate && $(PY) manage.py runserver 8000
+
+web:
+	cd frontend && npm start
+
+web-static:
+	cd frontend && npm run build:pages

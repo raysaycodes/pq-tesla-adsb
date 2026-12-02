@@ -1,0 +1,250 @@
+{
+ "schema_version": 1,
+ "experiment": "e6_merkle",
+ "meta": {
+  "git_commit": "c35ebffb057a9dac3ee0e694313c2a393385e10f",
+  "libraries": {
+   "python": "3.11.9",
+   "numpy": "2.4.6",
+   "simpy": "4.1.2",
+   "cryptography": "51.0.0",
+   "pqcrypto": "0.4.0"
+  },
+  "hardware": {
+   "machine": "AMD64",
+   "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+   "system": "Windows 10",
+   "cpu_count": 16
+  },
+  "seed": null,
+  "modelled": true,
+  "notes": "Analytic. Receivers still need the signed Merkle root + audit path for the anchor they join at; amortization reduces how often the *transmitter* signs and lets one signature be broadcast for many future epochs."
+ },
+ "params": {
+  "chain_length": 3600,
+  "interval_s": 1.0,
+  "hash_len_bytes": 16
+ },
+ "rows": [
+  {
+   "scheme": "ed25519",
+   "anchors_per_signature": 1,
+   "coverage_hours": 1.0,
+   "signatures_per_day": 24.0,
+   "proof_bytes": 0,
+   "blob_bytes": 91,
+   "fragments": 31,
+   "bytes_per_day_per_aircraft_unamortized": 2184,
+   "bytes_per_receiver_bootstrap": 91
+  },
+  {
+   "scheme": "ed25519",
+   "anchors_per_signature": 4,
+   "coverage_hours": 4.0,
+   "signatures_per_day": 6.0,
+   "proof_bytes": 32,
+   "blob_bytes": 123,
+   "fragments": 42,
+   "bytes_per_day_per_aircraft_unamortized": 2184,
+   "bytes_per_receiver_bootstrap": 123
+  },
+  {
+   "scheme": "ed25519",
+   "anchors_per_signature": 16,
+   "coverage_hours": 16.0,
+   "signatures_per_day": 1.5,
+   "proof_bytes": 64,
+   "blob_bytes": 155,
+   "fragments": 53,
+   "bytes_per_day_per_aircraft_unamortized": 2184,
+   "bytes_per_receiver_bootstrap": 155
+  },
+  {
+   "scheme": "ed25519",
+   "anchors_per_signature": 64,
+   "coverage_hours": 64.0,
+   "signatures_per_day": 0.375,
+   "proof_bytes": 96,
+   "blob_bytes": 187,
+   "fragments": 63,
+   "bytes_per_day_per_aircraft_unamortized": 2184,
+   "bytes_per_receiver_bootstrap": 187
+  },
+  {
+   "scheme": "ed25519",
+   "anchors_per_signature": 256,
+   "coverage_hours": 256.0,
+   "signatures_per_day": 0.09375,
+   "proof_bytes": 128,
+   "blob_bytes": 219,
+   "fragments": 74,
+   "bytes_per_day_per_aircraft_unamortized": 2184,
+   "bytes_per_receiver_bootstrap": 219
+  },
+  {
+   "scheme": "falcon512",
+   "anchors_per_signature": 1,
+   "coverage_hours": 1.0,
+   "signatures_per_day": 24.0,
+   "proof_bytes": 0,
+   "blob_bytes": 693,
+   "fragments": 232,
+   "bytes_per_day_per_aircraft_unamortized": 16632,
+   "bytes_per_receiver_bootstrap": 693
+  },
+  {
+   "scheme": "falcon512",
+   "anchors_per_signature": 4,
+   "coverage_hours": 4.0,
+   "signatures_per_day": 6.0,
+   "proof_bytes": 32,
+   "blob_bytes": 725,
+   "fragments": 243,
+   "bytes_per_day_per_aircraft_unamortized": 16632,
+   "bytes_per_receiver_bootstrap": 725
+  },
+  {
+   "scheme": "falcon512",
+   "anchors_per_signature": 16,
+   "coverage_hours": 16.0,
+   "signatures_per_day": 1.5,
+   "proof_bytes": 64,
+   "blob_bytes": 757,
+   "fragments": 253,
+   "bytes_per_day_per_aircraft_unamortized": 16632,
+   "bytes_per_receiver_bootstrap": 757
+  },
+  {
+   "scheme": "falcon512",
+   "anchors_per_signature": 64,
+   "coverage_hours": 64.0,
+   "signatures_per_day": 0.375,
+   "proof_bytes": 96,
+   "blob_bytes": 789,
+   "fragments": 264,
+   "bytes_per_day_per_aircraft_unamortized": 16632,
+   "bytes_per_receiver_bootstrap": 789
+  },
+  {
+   "scheme": "falcon512",
+   "anchors_per_signature": 256,
+   "coverage_hours": 256.0,
+   "signatures_per_day": 0.09375,
+   "proof_bytes": 128,
+   "blob_bytes": 821,
+   "fragments": 275,
+   "bytes_per_day_per_aircraft_unamortized": 16632,
+   "bytes_per_receiver_bootstrap": 821
+  },
+  {
+   "scheme": "mldsa44",
+   "anchors_per_signature": 1,
+   "coverage_hours": 1.0,
+   "signatures_per_day": 24.0,
+   "proof_bytes": 0,
+   "blob_bytes": 2447,
+   "fragments": 817,
+   "bytes_per_day_per_aircraft_unamortized": 58728,
+   "bytes_per_receiver_bootstrap": 2447
+  },
+  {
+   "scheme": "mldsa44",
+   "anchors_per_signature": 4,
+   "coverage_hours": 4.0,
+   "signatures_per_day": 6.0,
+   "proof_bytes": 32,
+   "blob_bytes": 2479,
+   "fragments": 827,
+   "bytes_per_day_per_aircraft_unamortized": 58728,
+   "bytes_per_receiver_bootstrap": 2479
+  },
+  {
+   "scheme": "mldsa44",
+   "anchors_per_signature": 16,
+   "coverage_hours": 16.0,
+   "signatures_per_day": 1.5,
+   "proof_bytes": 64,
+   "blob_bytes": 2511,
+   "fragments": 838,
+   "bytes_per_day_per_aircraft_unamortized": 58728,
+   "bytes_per_receiver_bootstrap": 2511
+  },
+  {
+   "scheme": "mldsa44",
+   "anchors_per_signature": 64,
+   "coverage_hours": 64.0,
+   "signatures_per_day": 0.375,
+   "proof_bytes": 96,
+   "blob_bytes": 2543,
+   "fragments": 849,
+   "bytes_per_day_per_aircraft_unamortized": 58728,
+   "bytes_per_receiver_bootstrap": 2543
+  },
+  {
+   "scheme": "mldsa44",
+   "anchors_per_signature": 256,
+   "coverage_hours": 256.0,
+   "signatures_per_day": 0.09375,
+   "proof_bytes": 128,
+   "blob_bytes": 2575,
+   "fragments": 859,
+   "bytes_per_day_per_aircraft_unamortized": 58728,
+   "bytes_per_receiver_bootstrap": 2575
+  },
+  {
+   "scheme": "slhdsa128s",
+   "anchors_per_signature": 1,
+   "coverage_hours": 1.0,
+   "signatures_per_day": 24.0,
+   "proof_bytes": 0,
+   "blob_bytes": 7883,
+   "fragments": 2629,
+   "bytes_per_day_per_aircraft_unamortized": 189192,
+   "bytes_per_receiver_bootstrap": 7883
+  },
+  {
+   "scheme": "slhdsa128s",
+   "anchors_per_signature": 4,
+   "coverage_hours": 4.0,
+   "signatures_per_day": 6.0,
+   "proof_bytes": 32,
+   "blob_bytes": 7915,
+   "fragments": 2639,
+   "bytes_per_day_per_aircraft_unamortized": 189192,
+   "bytes_per_receiver_bootstrap": 7915
+  },
+  {
+   "scheme": "slhdsa128s",
+   "anchors_per_signature": 16,
+   "coverage_hours": 16.0,
+   "signatures_per_day": 1.5,
+   "proof_bytes": 64,
+   "blob_bytes": 7947,
+   "fragments": 2650,
+   "bytes_per_day_per_aircraft_unamortized": 189192,
+   "bytes_per_receiver_bootstrap": 7947
+  },
+  {
+   "scheme": "slhdsa128s",
+   "anchors_per_signature": 64,
+   "coverage_hours": 64.0,
+   "signatures_per_day": 0.375,
+   "proof_bytes": 96,
+   "blob_bytes": 7979,
+   "fragments": 2661,
+   "bytes_per_day_per_aircraft_unamortized": 189192,
+   "bytes_per_receiver_bootstrap": 7979
+  },
+  {
+   "scheme": "slhdsa128s",
+   "anchors_per_signature": 256,
+   "coverage_hours": 256.0,
+   "signatures_per_day": 0.09375,
+   "proof_bytes": 128,
+   "blob_bytes": 8011,
+   "fragments": 2671,
+   "bytes_per_day_per_aircraft_unamortized": 189192,
+   "bytes_per_receiver_bootstrap": 8011
+  }
+ ]
+}

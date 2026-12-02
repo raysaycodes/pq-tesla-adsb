@@ -9,20 +9,28 @@ description = "Post-quantum bootstrap for TESLA-authenticated ADS-B over the 109
 readme = "README.md"
 requires-python = ">=3.11"
 license = { text = "MIT" }
-dependencies = ["cryptography", "numpy", "simpy"]
+dependencies = ["cryptography", "numpy", "simpy", "pqcrypto>=0.4,<1"]
 
 [project.optional-dependencies]
-pq = ["liboqs-python"]
+api = ["django>=5.2,<5.3", "djangorestframework", "django-cors-headers", "gunicorn"]
 dev = ["pytest", "hypothesis", "ruff", "mypy", "pre-commit", "matplotlib"]
 
 [tool.setuptools.packages.find]
 include = ["adsb_pq*"]
 
 [tool.ruff]
-line-length = 100
+line-length = 110
+extend-exclude = ["backend/api/migrations", "frontend"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E701", "E702"]
 
 [tool.mypy]
 strict = true
+ignore_missing_imports = true
 
 [tool.pytest.ini_options]
-testpaths = ["tests"]
+testpaths = ["tests", "backend"]
+pythonpath = [".", "backend"]
+DJANGO_SETTINGS_MODULE = "config.settings"

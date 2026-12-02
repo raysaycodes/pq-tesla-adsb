@@ -18,3 +18,5 @@ frontend/.angular/
 .idea/
 .vscode/
 .DS_Store
+frontend/public/results/
+.playwright-mcp/

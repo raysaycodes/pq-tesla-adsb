@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "pq-tesla-adsb result envelope",
+  "type": "object",
+  "required": ["schema_version", "experiment", "meta", "params", "rows"],
+  "properties": {
+    "schema_version": { "const": 1 },
+    "experiment": { "type": "string" },
+    "meta": {
+      "type": "object",
+      "required": ["git_commit", "libraries", "hardware", "seed", "modelled", "notes"],
+      "properties": {
+        "git_commit": { "type": "string" },
+        "libraries": { "type": "object" },
+        "hardware": { "type": "object" },
+        "seed": { "type": ["integer", "null"] },
+        "modelled": { "type": "boolean" },
+        "notes": { "type": "string" }
+      }
+    },
+    "params": { "type": "object" },
+    "rows": { "type": "array", "items": { "type": "object" } }
+  }
+}

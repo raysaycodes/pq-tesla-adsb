@@ -1,0 +1,514 @@
+{
+ "schema_version": 1,
+ "experiment": "e5_attacks",
+ "meta": {
+  "git_commit": "c35ebffb057a9dac3ee0e694313c2a393385e10f",
+  "libraries": {
+   "python": "3.11.9",
+   "numpy": "2.4.6",
+   "simpy": "4.1.2",
+   "cryptography": "51.0.0",
+   "pqcrypto": "0.4.0"
+  },
+  "hardware": {
+   "machine": "AMD64",
+   "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+   "system": "Windows 10",
+   "cpu_count": 16
+  },
+  "seed": 20261202,
+  "modelled": true,
+  "notes": "Modelled attack classes (no tooling). Poisoning: first-copy-wins receiver, round succeeds only if every kept fragment is genuine. Replay: freshness window check. DoS: bounded session table under fake-session flooding."
+ },
+ "params": {
+  "trials": 100
+ },
+ "rows": [
+  {
+   "scheme": "ed25519",
+   "forged_fraction": 0.0,
+   "fragments": 31,
+   "round_success_prob": 1.0,
+   "expected_latency_s": 190.46774193548382,
+   "expected_conflicting_indices": 0.0,
+   "log2_candidate_combinations": 0.0,
+   "attack": "fragment_poisoning"
+  },
+  {
+   "scheme": "ed25519",
+   "forged_fraction": 0.001,
+   "fragments": 31,
+   "round_success_prob": 0.9694605362958226,
+   "expected_latency_s": 196.4677620228207,
+   "expected_conflicting_indices": 0.031,
+   "log2_candidate_combinations": 0.031,
+   "attack": "fragment_poisoning"
+  },
+  {
+   "scheme": "ed25519",
+   "forged_fraction": 0.005,
+   "fragments": 31,
+   "round_success_prob": 0.8560822709551226,
+   "expected_latency_s": 222.48766082140776,
+   "expected_conflicting_indices": 0.155,
+   "log2_candidate_combinations": 0.155,
+   "attack": "fragment_poisoning"
+  },
+  {
+   "scheme": "ed25519",
+   "forged_fraction": 0.01,
+   "fragments": 31,
+   "round_success_prob": 0.7323033696543975,
+   "expected_latency_s": 260.09404002247453,
+   "expected_conflicting_indices": 0.31,
+   "log2_candidate_combinations": 0.31,
+   "attack": "fragment_poisoning"
+  },
+  {
+   "scheme": "ed25519",
+   "forged_fraction": 0.05,
+   "fragments": 31,
+   "round_success_prob": 0.2039068257457904,
+   "expected_latency_s": 934.0920356091414,
+   "expected_conflicting_indices": 1.55,
+   "log2_candidate_combinations": 1.55,
+   "attack": "fragment_poisoning"
+  },
+  {
+   "scheme": "falcon512",
+   "forged_fraction": 0.0,
+   "fragments": 232,
+   "round_success_prob": 1.0,
+   "expected_latency_s": 2093.6290322580644,
+   "expected_conflicting_indices": 0.0,
+   "log2_candidate_combinations": 0.0,
+   "attack": "fragment_poisoning"
+  },
+  {
+   "scheme": "falcon512",
+   "forged_fraction": 0.001,
+   "fragments": 232,
+   "round_success_prob": 0.7928540855310412,
+   "expected_latency_s": 2640.623376312408,
+   "expected_conflicting_indices": 0.232,
+   "log2_candidate_combinations": 0.232,
+   "attack": "fragment_poisoning"
+  },
+  {
+   "scheme": "falcon512",
+   "forged_fraction": 0.005,
+   "fragments": 232,
+   "round_success_prob": 0.31257535494124167,
+   "expected_latency_s": 6697.997776093473,
+   "expected_conflicting_indices": 1.16,
+   "log2_candidate_combinations": 1.16,
+   "attack": "fragment_poisoning"
+  },
+  {
+   "scheme": "falcon512",
+   "forged_fraction": 0.01,
+   "fragments": 232,
+   "round_success_prob": 0.09713262969004904,
+   "expected_latency_s": 21554.33286362009,
+   "expected_conflicting_indices": 2.32,
+   "log2_candidate_combinations": 2.32,
+   "attack": "fragment_poisoning"
+  },
+  {
+   "scheme": "falcon512",
+   "forged_fraction": 0.05,
+   "fragments": 232,
+   "round_success_prob": 6.790104013288998e-06,
+   "expected_latency_s": 308335340.3954633,
+   "expected_conflicting_indices": 11.600000000000001,
+   "log2_candidate_combinations": 11.600000000000001,
+   "attack": "fragment_poisoning"
+  },
+  {
+   "scheme": "mldsa44",
+   "forged_fraction": 0.0,
+   "fragments": 817,
+   "round_success_prob": 1.0,
+   "expected_latency_s": 8897.838709677419,
+   "expected_conflicting_indices": 0.0,
+   "log2_candidate_combinations": 0.0,
+   "attack": "fragment_poisoning"
+  },
+  {
+   "scheme": "mldsa44",
+   "forged_fraction": 0.001,
+   "fragments": 817,
+   "round_success_prob": 0.4415743930126949,
+   "expected_latency_s": 20150.259730802853,
+   "expected_conflicting_indices": 0.8170000000000001,
+   "log2_candidate_combinations": 0.8170000000000001,
+   "attack": "fragment_poisoning"
+  },
+  {
+   "scheme": "mldsa44",
+   "forged_fraction": 0.005,
+   "fragments": 817,
+   "round_success_prob": 0.016651638319386063,
+   "expected_latency_s": 534352.1483599866,
+   "expected_conflicting_indices": 4.085,
+   "log2_candidate_combinations": 4.085,
+   "attack": "fragment_poisoning"
+  },
+  {
+   "scheme": "mldsa44",
+   "forged_fraction": 0.01,
+   "fragments": 817,
+   "round_success_prob": 0.00027161514754597864,
+   "expected_latency_s": 32758992.972478475,
+   "expected_conflicting_indices": 8.17,
+   "log2_candidate_combinations": 8.17,
+   "attack": "fragment_poisoning"
+  },
+  {
+   "scheme": "mldsa44",
+   "forged_fraction": 0.05,
+   "fragments": 817,
+   "round_success_prob": 6.312269330671696e-19,
+   "expected_latency_s": null,
+   "expected_conflicting_indices": 40.85,
+   "log2_candidate_combinations": 40.85,
+   "attack": "fragment_poisoning"
+  },
+  {
+   "scheme": "slhdsa128s",
+   "forged_fraction": 0.0,
+   "fragments": 2629,
+   "round_success_prob": 1.0,
+   "expected_latency_s": 32722.82258064515,
+   "expected_conflicting_indices": 0.0,
+   "log2_candidate_combinations": 0.0,
+   "attack": "fragment_poisoning"
+  },
+  {
+   "scheme": "slhdsa128s",
+   "forged_fraction": 0.001,
+   "fragments": 2629,
+   "round_success_prob": 0.07205573393440176,
+   "expected_latency_s": 454132.111268694,
+   "expected_conflicting_indices": 2.629,
+   "log2_candidate_combinations": 2.629,
+   "attack": "fragment_poisoning"
+  },
+  {
+   "scheme": "slhdsa128s",
+   "forged_fraction": 0.005,
+   "fragments": 2629,
+   "round_success_prob": 1.8918176828685546e-06,
+   "expected_latency_s": 17297027550.259327,
+   "expected_conflicting_indices": 13.145,
+   "log2_candidate_combinations": 13.145,
+   "attack": "fragment_poisoning"
+  },
+  {
+   "scheme": "slhdsa128s",
+   "forged_fraction": 0.01,
+   "fragments": 2629,
+   "round_success_prob": 3.349088291725476e-12,
+   "expected_latency_s": 9770665844042618.0,
+   "expected_conflicting_indices": 26.29,
+   "log2_candidate_combinations": 26.29,
+   "attack": "fragment_poisoning"
+  },
+  {
+   "scheme": "slhdsa128s",
+   "forged_fraction": 0.05,
+   "fragments": 2629,
+   "round_success_prob": 2.7249485352177016e-59,
+   "expected_latency_s": null,
+   "expected_conflicting_indices": 131.45000000000002,
+   "log2_candidate_combinations": 131.45000000000002,
+   "attack": "fragment_poisoning"
+  },
+  {
+   "attack": "replay",
+   "chain_validity_s": 600,
+   "replay_age_s": 0,
+   "bootstrap_accepted": true,
+   "fraction_of_chain_keys_already_disclosed": 0.0
+  },
+  {
+   "attack": "replay",
+   "chain_validity_s": 600,
+   "replay_age_s": 300,
+   "bootstrap_accepted": true,
+   "fraction_of_chain_keys_already_disclosed": 0.49666666666666665
+  },
+  {
+   "attack": "replay",
+   "chain_validity_s": 600,
+   "replay_age_s": 1800,
+   "bootstrap_accepted": false,
+   "fraction_of_chain_keys_already_disclosed": 1.0
+  },
+  {
+   "attack": "replay",
+   "chain_validity_s": 600,
+   "replay_age_s": 7200,
+   "bootstrap_accepted": false,
+   "fraction_of_chain_keys_already_disclosed": 1.0
+  },
+  {
+   "attack": "replay",
+   "chain_validity_s": 600,
+   "replay_age_s": 43200,
+   "bootstrap_accepted": false,
+   "fraction_of_chain_keys_already_disclosed": 1.0
+  },
+  {
+   "attack": "replay",
+   "chain_validity_s": 600,
+   "replay_age_s": 172800,
+   "bootstrap_accepted": false,
+   "fraction_of_chain_keys_already_disclosed": 1.0
+  },
+  {
+   "attack": "replay",
+   "chain_validity_s": 3600,
+   "replay_age_s": 0,
+   "bootstrap_accepted": true,
+   "fraction_of_chain_keys_already_disclosed": 0.0
+  },
+  {
+   "attack": "replay",
+   "chain_validity_s": 3600,
+   "replay_age_s": 300,
+   "bootstrap_accepted": true,
+   "fraction_of_chain_keys_already_disclosed": 0.08277777777777778
+  },
+  {
+   "attack": "replay",
+   "chain_validity_s": 3600,
+   "replay_age_s": 1800,
+   "bootstrap_accepted": true,
+   "fraction_of_chain_keys_already_disclosed": 0.49944444444444447
+  },
+  {
+   "attack": "replay",
+   "chain_validity_s": 3600,
+   "replay_age_s": 7200,
+   "bootstrap_accepted": false,
+   "fraction_of_chain_keys_already_disclosed": 1.0
+  },
+  {
+   "attack": "replay",
+   "chain_validity_s": 3600,
+   "replay_age_s": 43200,
+   "bootstrap_accepted": false,
+   "fraction_of_chain_keys_already_disclosed": 1.0
+  },
+  {
+   "attack": "replay",
+   "chain_validity_s": 3600,
+   "replay_age_s": 172800,
+   "bootstrap_accepted": false,
+   "fraction_of_chain_keys_already_disclosed": 1.0
+  },
+  {
+   "attack": "replay",
+   "chain_validity_s": 86400,
+   "replay_age_s": 0,
+   "bootstrap_accepted": true,
+   "fraction_of_chain_keys_already_disclosed": 0.0
+  },
+  {
+   "attack": "replay",
+   "chain_validity_s": 86400,
+   "replay_age_s": 300,
+   "bootstrap_accepted": true,
+   "fraction_of_chain_keys_already_disclosed": 0.003449074074074074
+  },
+  {
+   "attack": "replay",
+   "chain_validity_s": 86400,
+   "replay_age_s": 1800,
+   "bootstrap_accepted": true,
+   "fraction_of_chain_keys_already_disclosed": 0.020810185185185185
+  },
+  {
+   "attack": "replay",
+   "chain_validity_s": 86400,
+   "replay_age_s": 7200,
+   "bootstrap_accepted": true,
+   "fraction_of_chain_keys_already_disclosed": 0.08331018518518518
+  },
+  {
+   "attack": "replay",
+   "chain_validity_s": 86400,
+   "replay_age_s": 43200,
+   "bootstrap_accepted": true,
+   "fraction_of_chain_keys_already_disclosed": 0.49997685185185187
+  },
+  {
+   "attack": "replay",
+   "chain_validity_s": 86400,
+   "replay_age_s": 172800,
+   "bootstrap_accepted": false,
+   "fraction_of_chain_keys_already_disclosed": 1.0
+  },
+  {
+   "attack": "dos_session_flood",
+   "scheme": "ed25519",
+   "policy": "fifo",
+   "fake_sessions_per_slot": 0.0,
+   "table_sessions": 4,
+   "fragments": 31,
+   "completion_prob": 1.0,
+   "median_slots": 119.5
+  },
+  {
+   "attack": "dos_session_flood",
+   "scheme": "ed25519",
+   "policy": "fifo",
+   "fake_sessions_per_slot": 0.05,
+   "table_sessions": 4,
+   "fragments": 31,
+   "completion_prob": 1.0,
+   "median_slots": 209.5
+  },
+  {
+   "attack": "dos_session_flood",
+   "scheme": "ed25519",
+   "policy": "fifo",
+   "fake_sessions_per_slot": 0.2,
+   "table_sessions": 4,
+   "fragments": 31,
+   "completion_prob": 0.0,
+   "median_slots": null
+  },
+  {
+   "attack": "dos_session_flood",
+   "scheme": "ed25519",
+   "policy": "fifo",
+   "fake_sessions_per_slot": 1.0,
+   "table_sessions": 4,
+   "fragments": 31,
+   "completion_prob": 0.0,
+   "median_slots": null
+  },
+  {
+   "attack": "dos_session_flood",
+   "scheme": "ed25519",
+   "policy": "pin_most_complete",
+   "fake_sessions_per_slot": 0.0,
+   "table_sessions": 4,
+   "fragments": 31,
+   "completion_prob": 1.0,
+   "median_slots": 119.5
+  },
+  {
+   "attack": "dos_session_flood",
+   "scheme": "ed25519",
+   "policy": "pin_most_complete",
+   "fake_sessions_per_slot": 0.05,
+   "table_sessions": 4,
+   "fragments": 31,
+   "completion_prob": 1.0,
+   "median_slots": 139.0
+  },
+  {
+   "attack": "dos_session_flood",
+   "scheme": "ed25519",
+   "policy": "pin_most_complete",
+   "fake_sessions_per_slot": 0.2,
+   "table_sessions": 4,
+   "fragments": 31,
+   "completion_prob": 1.0,
+   "median_slots": 130.0
+  },
+  {
+   "attack": "dos_session_flood",
+   "scheme": "ed25519",
+   "policy": "pin_most_complete",
+   "fake_sessions_per_slot": 1.0,
+   "table_sessions": 4,
+   "fragments": 31,
+   "completion_prob": 1.0,
+   "median_slots": 126.5
+  },
+  {
+   "attack": "dos_session_flood",
+   "scheme": "falcon512",
+   "policy": "fifo",
+   "fake_sessions_per_slot": 0.0,
+   "table_sessions": 4,
+   "fragments": 232,
+   "completion_prob": 1.0,
+   "median_slots": 1534.5
+  },
+  {
+   "attack": "dos_session_flood",
+   "scheme": "falcon512",
+   "policy": "fifo",
+   "fake_sessions_per_slot": 0.05,
+   "table_sessions": 4,
+   "fragments": 232,
+   "completion_prob": 0.0,
+   "median_slots": null
+  },
+  {
+   "attack": "dos_session_flood",
+   "scheme": "falcon512",
+   "policy": "fifo",
+   "fake_sessions_per_slot": 0.2,
+   "table_sessions": 4,
+   "fragments": 232,
+   "completion_prob": 0.0,
+   "median_slots": null
+  },
+  {
+   "attack": "dos_session_flood",
+   "scheme": "falcon512",
+   "policy": "fifo",
+   "fake_sessions_per_slot": 1.0,
+   "table_sessions": 4,
+   "fragments": 232,
+   "completion_prob": 0.0,
+   "median_slots": null
+  },
+  {
+   "attack": "dos_session_flood",
+   "scheme": "falcon512",
+   "policy": "pin_most_complete",
+   "fake_sessions_per_slot": 0.0,
+   "table_sessions": 4,
+   "fragments": 232,
+   "completion_prob": 1.0,
+   "median_slots": 1534.5
+  },
+  {
+   "attack": "dos_session_flood",
+   "scheme": "falcon512",
+   "policy": "pin_most_complete",
+   "fake_sessions_per_slot": 0.05,
+   "table_sessions": 4,
+   "fragments": 232,
+   "completion_prob": 1.0,
+   "median_slots": 1525.5
+  },
+  {
+   "attack": "dos_session_flood",
+   "scheme": "falcon512",
+   "policy": "pin_most_complete",
+   "fake_sessions_per_slot": 0.2,
+   "table_sessions": 4,
+   "fragments": 232,
+   "completion_prob": 1.0,
+   "median_slots": 1536.0
+  },
+  {
+   "attack": "dos_session_flood",
+   "scheme": "falcon512",
+   "policy": "pin_most_complete",
+   "fake_sessions_per_slot": 1.0,
+   "table_sessions": 4,
+   "fragments": 232,
+   "completion_prob": 1.0,
+   "median_slots": 1490.5
+  }
+ ]
+}
