@@ -1,5 +1,5 @@
-// GitHub Pages build: static mode only (reads assets/results copied from /results at build time).
+// GitHub Pages build: static results by default; switches to live mode when the hosted API answers.
 export const environment = {
-  staticMode: true,
-  apiBase: '',
+  staticMode: false,
+  apiBase: 'https://pq-tesla-adsb-api.onrender.com/api',
 };

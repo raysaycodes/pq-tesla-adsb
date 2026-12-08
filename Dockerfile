@@ -9,4 +9,4 @@ COPY results ./results
 ENV ADSB_RESULTS_DIR=/app/results DJANGO_DB_PATH=/data/db.sqlite3
 WORKDIR /app/backend
 EXPOSE 8000
-CMD ["sh", "-c", "mkdir -p /data && python manage.py migrate --noinput && gunicorn config.wsgi:application -b 0.0.0.0:8000"]
+CMD ["sh", "-c", "mkdir -p /data && python manage.py migrate --noinput && gunicorn config.wsgi:application -b 0.0.0.0:${PORT:-8000}"]
