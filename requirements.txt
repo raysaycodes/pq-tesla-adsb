@@ -1,4 +1,4 @@
-cryptography>=43
+cryptography>=51.0.1
 numpy>=1.26
 simpy>=4.1
 pqcrypto>=0.4,<1
